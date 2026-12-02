@@ -1,0 +1,9 @@
+# Dataset and extracted images
+/data.zip
+/data/
+
+# Runtime output and local environments
+/.venv/
+/runs/
+/__pycache__/
+/.ipynb_checkpoints/

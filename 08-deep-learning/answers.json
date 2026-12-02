@@ -1,0 +1,52 @@
+{
+  "upstream_commit": "9e53195575c1e350e4137e9df093eb77899a5b2d",
+  "dataset_sha256": "9e53453e3017502f22860cb08558f0cdb343e102fb61feab75960616185e7d67",
+  "runtime": {
+    "hardware": "Google Colab CPU",
+    "python": "3.11.17",
+    "torch": "2.9.0+cpu",
+    "torchvision": "0.24.0+cpu",
+    "numpy": "2.3.3",
+    "Pillow": "11.3.0",
+    "torch_threads": 2
+  },
+  "counts": {
+    "train": 800,
+    "evaluation": 201,
+    "class_mapping": {
+      "curly": 0,
+      "straight": 1
+    }
+  },
+  "answers": {
+    "Q1": {
+      "raw": null,
+      "rounded": "nn.BCEWithLogitsLoss()"
+    },
+    "Q2": {
+      "raw": 20073473,
+      "rounded": 20073473,
+      "independent_parameter_sum": {
+        "conv": 896,
+        "hidden": 20072512,
+        "output": 65
+      }
+    },
+    "Q3": {
+      "raw": 0.808125,
+      "rounded": 0.81
+    },
+    "Q4": {
+      "raw": 0.13934083913625106,
+      "rounded": 0.139
+    },
+    "Q5": {
+      "raw": 0.5754194738556496,
+      "rounded": 0.575
+    },
+    "Q6": {
+      "raw": 0.7233830845771144,
+      "rounded": 0.72
+    }
+  }
+}
