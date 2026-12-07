@@ -1,0 +1,12 @@
+.venv
+__pycache__
+.pytest_cache
+.git
+tests
+*.pyc
+README.md
+homework.md
+asset_manifest.json
+download_assets.py
+answers.json
+inference_results.json
